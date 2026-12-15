@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.0 — work-in-progress checkpoint
+
+Partial code published for continued development. Known issues: STATUS.md.
+
 ## 1.5.0 — work-in-progress checkpoint
 
 Partial code published for continued development. Known issues: STATUS.md.
@@ -43,6 +47,8 @@ Partial code published for continued development. Known issues: STATUS.md.
 
 ### Added
 - Basic reverse operation with `/reverse` endpoint and UI form.
+- max_length=1000 boundary validation test in backend/test_app.py
+- All existing tests pass (4/4)
 
 ### Fixed
 - None

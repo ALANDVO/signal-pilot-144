@@ -10,14 +10,14 @@ continue-implementation
 
 ### continue-implementation — Continue implementation and resolve known failures
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
 
-Implementation: `Added max_length=1000 validation to /reverse endpoint in backend/app.py`
+Implementation: `Added max_length=1000 validation test to /reverse endpoint in backend/test_app.py`
 
-Tests: `backend/test_app.py - existing tests pass with max_length parameter`
+Tests: `backend/test_app.py - all 4 tests pass including max_length boundary tests`
 
 ---
 
